@@ -78,8 +78,8 @@ importers:
         specifier: ^0.0.2
         version: 0.0.2
       '@kazura/web-util':
-        specifier: ^2.5.1
-        version: 2.5.1
+        specifier: ^3.0.0
+        version: 3.0.0
       ahooks:
         specifier: ^3.9.7
         version: 3.9.7(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -169,8 +169,8 @@ importers:
         specifier: ^0.0.2
         version: 0.0.2
       '@kazura/web-util':
-        specifier: ^2.5.1
-        version: 2.5.1
+        specifier: ^3.0.0
+        version: 3.0.0
       ahooks:
         specifier: ^3.9.7
         version: 3.9.7(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -251,8 +251,8 @@ importers:
         specifier: workspace:*
         version: link:../sdk-utils
       '@kazura/web-util':
-        specifier: ^2.5.1
-        version: 2.5.1
+        specifier: ^3.0.0
+        version: 3.0.0
       '@types/react':
         specifier: ^19.2.18
         version: 19.2.18
@@ -294,8 +294,8 @@ importers:
         specifier: ^3.3.0
         version: 3.3.0
       '@kazura/web-util':
-        specifier: ^2.5.1
-        version: 2.5.1
+        specifier: ^3.0.0
+        version: 3.0.0
       axios:
         specifier: ^1.20.0
         version: 1.20.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
@@ -888,6 +888,10 @@ packages:
   '@kazura/web-util@2.5.1':
     resolution: {integrity: sha512-5ibKKz8TrlDAIbh5zbgwFMeKHxPU4xtGv0kwDXQgK4Z0bi2mWViW9IExu641MyOXsd3tkj09FpVVC3esZQoeXg==}
     engines: {node: '>=22.18.0'}
+
+  '@kazura/web-util@3.0.0':
+    resolution: {integrity: sha512-BCwcfG3C93DqchnoFzTZRVa2UZi0hjWWZkPW+1bweFCjmSOT3k0GlQgFTDFvUjjyG4TkKqlRHP9hj6O+aKyWrg==}
+    engines: {node: '>=26.2.0'}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     resolution: {integrity: sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==}
@@ -1507,6 +1511,9 @@ packages:
   '@types/big.js@6.2.2':
     resolution: {integrity: sha512-e2cOW9YlVzFY2iScnGBBkplKsrn2CsObHQ2Hiw4V1sSyiGbgWL8IyqE3zFi1Pt5o1pdAtYkDAIsF3KKUPjdzaA==}
 
+  '@types/big.js@7.0.0':
+    resolution: {integrity: sha512-WfAGp7IbJvyB8EmWK4tJD24rJRAL6uVbw3LV/hJntFNam+os9KWKj0PzXo8rRRpjupYK8U0M8FoBB8dBhWF2dg==}
+
   '@types/crypto-js@4.2.2':
     resolution: {integrity: sha512-sDOLlVbHhXpAUAL0YHDUUwDZf3iN4Bwi4W6a0W0b+QcAezUbRtH4FVb+9J4h+XFPW7l/gQ9F8qC7P+Ec4k8QVQ==}
 
@@ -1879,6 +1886,9 @@ packages:
   copy-to-clipboard@3.3.3:
     resolution: {integrity: sha512-2KV8NhB5JqC3ky0r9PMCAZKbUHSwtEo4CwCs0KXgruG43gX5PMqDEBbVU4OUzw2MuAWUfsuFmWvEKG5QRfSnJA==}
 
+  copy-to-clipboard@4.0.2:
+    resolution: {integrity: sha512-gklSft7IuhriZKHKpuoA1fpJSLPNgvUMWMo5BlnzAJm0zNKnznoSv23IjtNqclx8eKi6ZcdvFFzYEER/+U1LoQ==}
+
   cosmiconfig@7.1.0:
     resolution: {integrity: sha512-AdmX6xUzdNASswsFtmwSt7Vj8po9IuqXm0UXz7QKPuEUmPB4XyjGfaAr2PSuELMwkRMVH1EpIkX5bTZGRB3eCA==}
     engines: {node: '>=10'}
@@ -1942,6 +1952,9 @@ packages:
 
   dompurify@3.4.14:
     resolution: {integrity: sha512-dVoH9z+MY+C9IilgGCk3YfFqjLi3fChm2OiKJMzh6axrJ5qwxqWaZamgmHrpv22CN/KdbZJuGEGgfQoL00LTdg==}
+
+  dompurify@3.5.1:
+    resolution: {integrity: sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==}
 
   dotenv@16.6.1:
     resolution: {integrity: sha512-uBq4egWHTcTt33a72vpSG0z3HnPuIl6NqYcTrKEg2azoEyl2hpW0zqlxysq2pK9HlDIHyHyakeYaYnSAwd8bow==}
@@ -2937,6 +2950,10 @@ packages:
     resolution: {integrity: sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==}
     hasBin: true
 
+  uuid@14.0.3:
+    resolution: {integrity: sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw==}
+    hasBin: true
+
   validator@13.15.35:
     resolution: {integrity: sha512-TQ5pAGhd5whStmqWvYF4OjQROlmv9SMFVt37qoCBdqRffuuklWYQlCNnEs2ZaIBD1kZRNnikiZOS1eqgkar0iw==}
     engines: {node: '>= 0.10'}
@@ -3655,6 +3672,19 @@ snapshots:
       file-saver: 2.0.5
       uuid: 11.1.1
 
+  '@kazura/web-util@3.0.0':
+    dependencies:
+      '@kazura/common': 0.0.1
+      '@kazura/validator': 0.0.1
+      '@types/big.js': 7.0.0
+      '@types/file-saver': 2.0.7
+      big.js: 7.0.1
+      copy-to-clipboard: 4.0.2
+      dayjs: 1.11.23
+      dompurify: 3.5.1
+      file-saver: 2.0.5
+      uuid: 14.0.3
+
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
 
@@ -4217,6 +4247,8 @@ snapshots:
 
   '@types/big.js@6.2.2': {}
 
+  '@types/big.js@7.0.0': {}
+
   '@types/crypto-js@4.2.2': {}
 
   '@types/eslint@8.56.12':
@@ -4698,6 +4730,8 @@ snapshots:
     dependencies:
       toggle-selection: 1.0.6
 
+  copy-to-clipboard@4.0.2: {}
+
   cosmiconfig@7.1.0:
     dependencies:
       '@types/parse-json': 4.0.2
@@ -4754,6 +4788,10 @@ snapshots:
   detect-libc@2.1.2: {}
 
   dompurify@3.4.14:
+    optionalDependencies:
+      '@types/trusted-types': 2.0.7
+
+  dompurify@3.5.1:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
 
@@ -5782,6 +5820,8 @@ snapshots:
       which-typed-array: 1.1.22
 
   uuid@11.1.1: {}
+
+  uuid@14.0.3: {}
 
   validator@13.15.35: {}
 
