@@ -69,8 +69,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1(mobx@6.16.1)(react@19.2.8)
       '@kazura/react-toolkit':
-        specifier: ^1.1.0
-        version: 1.1.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: ^2.0.0
+        version: 2.0.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@kazura/validator':
         specifier: ^0.0.1
         version: 0.0.1
@@ -160,8 +160,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1(mobx@6.16.1)(react@19.2.8)
       '@kazura/react-toolkit':
-        specifier: ^1.1.0
-        version: 1.1.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: ^2.0.0
+        version: 2.0.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@kazura/validator':
         specifier: ^0.0.1
         version: 0.0.1
@@ -859,12 +859,12 @@ packages:
       mobx: '>=6.13.7'
       react: '>=18.3.1'
 
-  '@kazura/react-toolkit@1.1.0':
-    resolution: {integrity: sha512-bZERuXHpmkn5wDOqhtdhJyGW2qxmem6bIYdCSOYvdqnm4j0zsHAKakOyIwQu8J0KB2JIZtg+wJQWLhNYxWljMA==}
-    engines: {node: '>=22.20.0'}
+  '@kazura/react-toolkit@2.0.0':
+    resolution: {integrity: sha512-SfNd8oISX98mBUh92UCBFhyki88Iaw+A4TFWCmUYHcgl08JlKSEHOjqYp/VZ9g/b5YvqCdLhYwxZjGEUZ/gBXg==}
+    engines: {node: '>=26.2.0'}
     peerDependencies:
-      react: '>=18.3.1'
-      react-dom: '>=18.3.1'
+      react: '>=19.3.1'
+      react-dom: '>=19.3.1'
 
   '@kazura/validator@0.0.1':
     resolution: {integrity: sha512-ZjJ2qXcJr8V7jZ4DUyEJP9TiiJKjPsHmheKXF5GZvWwqcT1rPi8NVgFQyFYLC+VkhKRwZgk42+QmHJtf/AXP3g==}
@@ -3616,7 +3616,7 @@ snapshots:
       mobx: 6.16.1
       react: 19.2.8
 
-  '@kazura/react-toolkit@1.1.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@kazura/react-toolkit@2.0.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
