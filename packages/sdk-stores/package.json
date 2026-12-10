@@ -13,7 +13,7 @@
     "build": "pnpm clean && komekko"
   },
   "dependencies": {
-    "@kazura/react-mobx": "^2.1.1",
+    "@kazura/react-mobx": "^3.0.0",
     "mobx": "6.16.1"
   },
   "devDependencies": {

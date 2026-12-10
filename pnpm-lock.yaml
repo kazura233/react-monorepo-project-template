@@ -66,8 +66,8 @@ importers:
         specifier: ^1.0.0
         version: 1.0.0(@types/react@19.2.18)(react-router@8.3.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)
       '@kazura/react-mobx':
-        specifier: ^2.1.1
-        version: 2.1.1(mobx@6.16.1)(react@19.2.8)
+        specifier: ^3.0.0
+        version: 3.0.0(mobx@6.16.1)(react@19.2.8)
       '@kazura/react-toolkit':
         specifier: ^1.1.0
         version: 1.1.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -157,8 +157,8 @@ importers:
         specifier: ^1.0.0
         version: 1.0.0(@types/react@19.2.18)(react-router@8.3.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)
       '@kazura/react-mobx':
-        specifier: ^2.1.1
-        version: 2.1.1(mobx@6.16.1)(react@19.2.8)
+        specifier: ^3.0.0
+        version: 3.0.0(mobx@6.16.1)(react@19.2.8)
       '@kazura/react-toolkit':
         specifier: ^1.1.0
         version: 1.1.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -316,8 +316,8 @@ importers:
   packages/sdk-stores:
     dependencies:
       '@kazura/react-mobx':
-        specifier: ^2.1.1
-        version: 2.1.1(mobx@6.16.1)(react@19.2.8)
+        specifier: ^3.0.0
+        version: 3.0.0(mobx@6.16.1)(react@19.3.1)
       mobx:
         specifier: 6.16.1
         version: 6.16.1
@@ -852,12 +852,12 @@ packages:
       react: '>=18.3.1'
       react-router: '>=7.9.2'
 
-  '@kazura/react-mobx@2.1.1':
-    resolution: {integrity: sha512-BsXvlXhfqmurqABmFRrUJ4wGqOMY+FgrDVCvatRRQxssmwJrN3YuhuriJW201M58ZDVCOgDNRlCzHOVteukP+g==}
-    engines: {node: '>=22.20.0'}
+  '@kazura/react-mobx@3.0.0':
+    resolution: {integrity: sha512-/nQn6w3HdvpCGQBwWPE5ggFJqMqltlWCCSe51RmMtaT1C5AICSE8wAa8WRycfNNd2DZwL7m42PxKNvYx/eMaSg==}
+    engines: {node: '>=26.2.0'}
     peerDependencies:
-      mobx: '>=6.13.7'
-      react: '>=18.3.1'
+      mobx: '>=7.1.8'
+      react: '>=19.3.1'
 
   '@kazura/react-toolkit@1.1.0':
     resolution: {integrity: sha512-bZERuXHpmkn5wDOqhtdhJyGW2qxmem6bIYdCSOYvdqnm4j0zsHAKakOyIwQu8J0KB2JIZtg+wJQWLhNYxWljMA==}
@@ -2164,6 +2164,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globals@17.11.0:
     resolution: {integrity: sha512-Z2I8hM+PbJDXQDq3Icgpzv+mPdwr68iZUU9d5WW4FuXfDUQfkZaZuvjMv42/5crNyw154+9+VWXbYrUgDXbxNw==}
@@ -2720,6 +2721,10 @@ packages:
 
   react@19.2.8:
     resolution: {integrity: sha512-PWaYA1L/q9u2u7xYQi+Y3L3Yfnie7XyLeaJICV1MGD6LprsBxcAqGjYyr0eY3p+QdsA+x/Irkt4Qif8D63+Sbw==}
+    engines: {node: '>=0.10.0'}
+
+  react@19.3.1:
+    resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
 
   reflect-metadata@0.2.2:
@@ -3611,10 +3616,15 @@ snapshots:
       react: 19.2.8
       react-router: 8.3.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
 
-  '@kazura/react-mobx@2.1.1(mobx@6.16.1)(react@19.2.8)':
+  '@kazura/react-mobx@3.0.0(mobx@6.16.1)(react@19.2.8)':
     dependencies:
       mobx: 6.16.1
       react: 19.2.8
+
+  '@kazura/react-mobx@3.0.0(mobx@6.16.1)(react@19.3.1)':
+    dependencies:
+      mobx: 6.16.1
+      react: 19.3.1
 
   '@kazura/react-toolkit@1.1.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
@@ -5552,6 +5562,8 @@ snapshots:
       react-dom: 19.2.8(react@19.2.8)
 
   react@19.2.8: {}
+
+  react@19.3.1: {}
 
   reflect-metadata@0.2.2: {}
 
