@@ -13,3 +13,4 @@ minimumReleaseAgeExclude:
   - '@ant-design/*'
   - '@typescript-eslint/*'
   - typescript-eslint
+  - react-router
