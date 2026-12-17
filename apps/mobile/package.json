@@ -42,7 +42,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "code-inspector-plugin": "^2.0.9",
-    "typescript": "^5.9.3",
+    "typescript": "^7.0.2",
     "vite": "^8.4.4",
     "vite-plugin-global-vars": "^0.2.0",
     "vite-plugin-react-fs-router": "^0.2.0"
