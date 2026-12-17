@@ -22,7 +22,7 @@
     "react-router": "^8.5.5"
   },
   "devDependencies": {
-    "komekko": "^0.3.1",
+    "komekko": "^1.0.0",
     "rimraf": "^6.1.5",
     "tslib": "^2.9.1",
     "typescript": "^5.9.3"
