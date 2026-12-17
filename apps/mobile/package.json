@@ -36,7 +36,7 @@
     "react-router": "^8.5.5"
   },
   "devDependencies": {
-    "@kazura/vite-plugin-eslint": "^0.1.1",
+    "@kazura/vite-plugin-eslint": "^1.0.0",
     "@types/node": "^24.19.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
