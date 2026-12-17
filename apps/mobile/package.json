@@ -21,7 +21,7 @@
     "@kazura/react-toolkit": "^1.1.0",
     "@kazura/validator": "^0.0.1",
     "@kazura/vite-config": "^0.0.2",
-    "@kazura/web-util": "^2.5.1",
+    "@kazura/web-util": "^3.0.0",
     "@internal-packages/sdk-commons": "workspace:*",
     "@internal-packages/sdk-services": "workspace:*",
     "@internal-packages/sdk-stores": "workspace:*",

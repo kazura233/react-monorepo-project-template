@@ -13,7 +13,7 @@
     "build": "pnpm clean && komekko"
   },
   "dependencies": {
-    "@kazura/web-util": "^2.5.1",
+    "@kazura/web-util": "^3.0.0",
     "@internal-packages/sdk-commons": "workspace:*",
     "@internal-packages/sdk-utils": "workspace:*",
     "@internal-packages/sdk-types": "workspace:*",
